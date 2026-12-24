@@ -1,0 +1,22 @@
+[
+  {
+    "feature": "vibration",
+    "importance": 0.2773
+  },
+  {
+    "feature": "maintenance_days",
+    "importance": 0.2698
+  },
+  {
+    "feature": "operating_hours",
+    "importance": 0.18
+  },
+  {
+    "feature": "temperature",
+    "importance": 0.151
+  },
+  {
+    "feature": "pressure",
+    "importance": 0.122
+  }
+]
